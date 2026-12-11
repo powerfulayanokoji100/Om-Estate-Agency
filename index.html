@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Om Estate Agency | Property in Vasai West</title>
+<meta name="description" content="Om Estate Agency, Vasai West. Buy, sell and rent property. Call +91 92730 53861.">
+<meta name="theme-color" content="#3A2415">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&amp;family=Manrope:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+:root{--hl:clamp(2.1rem,min(8.2vw,9vh),4.4rem);--cream:#FBF6EC;--black:#1C0F0C;--walnut:#4A1F18;--brass:#C99A4B;--serif:"Cormorant Garamond",Georgia,serif;--sans:Manrope,system-ui,-apple-system,"Segoe UI",sans-serif}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:auto}
+html.lenis,html.lenis body{height:auto}
+.lenis.lenis-smooth{scroll-behavior:auto!important}
+.lenis.lenis-stopped{overflow:hidden}
+body{font-family:var(--sans);background:var(--cream);color:var(--black);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.05}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.label{font-size:.72rem;letter-spacing:.32em;text-transform:uppercase;color:var(--brass);font-weight:500}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 28px;border:1px solid var(--brass);font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;font-weight:500;transition:transform .35s,background .35s,color .35s,box-shadow .35s;cursor:pointer}
+.btn:hover{transform:translateY(-3px);box-shadow:0 14px 28px rgba(0,0,0,.25)}
+.btn-fill{background:var(--brass);color:var(--black)}
+.btn-line{background:transparent;color:var(--cream)}
+.btn-line:hover{background:var(--brass);color:var(--black)}
+.btn-dark{background:var(--walnut);color:var(--cream);border-color:var(--walnut)}
+.btn-dark:hover{background:var(--black)}
+
+/* Preloader */
+#pre{position:fixed;inset:0;z-index:100;background:var(--walnut);display:flex;align-items:center;justify-content:center;flex-direction:column;gap:18px}
+#pre .word{font-family:var(--serif);font-size:clamp(2rem,7vw,4.5rem);color:var(--cream);display:flex;overflow:hidden;letter-spacing:.2em}
+#pre .word span{display:inline-block;transform:translateY(110%);opacity:0;animation:rise .9s cubic-bezier(.2,.8,.2,1) forwards}
+#pre .bar{width:120px;height:1px;background:rgba(201,154,75,.3);overflow:hidden}
+#pre .bar i{display:block;height:100%;width:100%;background:var(--brass);transform:translateX(-100%);animation:load 1.8s ease forwards}
+@keyframes rise{to{transform:none;opacity:1}}
+@keyframes load{to{transform:none}}
+
+/* Hero */
+.hero{position:relative;height:100vh;height:100svh;overflow:hidden;background:var(--walnut)}
+.vwrap{position:absolute;inset:0;transform-origin:center;will-change:transform}
+.vwrap video{width:100%;height:100%;object-fit:cover;display:block;background:var(--walnut)}
+.shade{position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(26,14,8,.62) 0%,rgba(26,14,8,.12) 34%,rgba(26,14,8,.28) 55%,rgba(26,14,8,.88) 100%)}
+.nav{position:absolute;top:0;left:0;right:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:22px 24px;padding-top:calc(22px + env(safe-area-inset-top,0px))}
+.logo{font-family:var(--serif);font-size:1.5rem;letter-spacing:.28em;color:var(--cream)}
+.nav .btn{min-height:42px;padding:0 20px;font-size:.74rem}
+.hero-ui{position:absolute;left:0;right:0;bottom:0;z-index:4;padding:0 24px 64px;max-width:1180px;margin:0 auto}
+.stage{position:relative;height:calc(var(--hl)*3.3)}
+.slide{position:absolute;left:0;bottom:0;right:0;opacity:0;visibility:hidden;will-change:transform,opacity,filter}
+.slide h1,.slide h2{font-size:var(--hl);color:var(--cream);max-width:20ch;font-weight:500;line-height:1.04}
+.hero-ui .label{display:block;margin-bottom:18px}
+.sub{color:rgba(253,251,247,.88);font-size:clamp(.9rem,1.3vw,1.02rem);max-width:46ch;margin:22px 0 26px;font-weight:300;will-change:transform}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.scroll{position:absolute;right:24px;bottom:68px;z-index:4;display:flex;flex-direction:column;align-items:center;gap:10px;color:var(--cream);font-size:.62rem;letter-spacing:.3em;text-transform:uppercase;writing-mode:vertical-rl}
+.scroll i{display:block;width:1px;height:56px;background:linear-gradient(var(--brass),transparent);animation:drip 2s ease-in-out infinite;transform-origin:top}
+@keyframes drip{0%{transform:scaleY(0)}60%{transform:scaleY(1)}100%{transform:scaleY(1);opacity:0}}
+.prog{position:absolute;left:0;bottom:0;height:3px;width:100%;background:var(--brass);transform:scaleX(0);transform-origin:left;z-index:5}
+
+/* Sections */
+section.s{padding:clamp(72px,11vw,140px) 0}
+.s h2.t{font-size:clamp(1.9rem,4.2vw,3.3rem);margin:16px 0 0;max-width:18ch}
+.lead{max-width:52ch;color:#4b4338;margin-top:18px}
+.trust{background:var(--black);color:var(--cream);padding:56px 0}
+.trust .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:36px 20px}
+.trust .n{font-family:var(--serif);font-size:clamp(1.7rem,3.4vw,2.6rem);color:var(--brass);line-height:1}
+.trust p{font-size:.84rem;color:rgba(253,251,247,.75);margin-top:10px}
+.cards{display:grid;gap:22px;margin-top:48px}
+.card{position:relative;overflow:hidden;min-height:420px;display:flex;flex-direction:column;justify-content:flex-end;padding:28px;color:var(--cream);transition:transform .5s,box-shadow .5s}
+.card::before{content:"";position:absolute;inset:0;transition:transform 1.1s cubic-bezier(.2,.8,.2,1);z-index:0}
+.card:nth-child(1)::before{background:#2a190e url(img-buy.jpg) center/cover no-repeat}
+.card:nth-child(2)::before{background:#2a190e url(img-sell.jpg) center/cover no-repeat}
+.card:nth-child(3)::before{background:#2a190e url(img-rent.jpg) center/cover no-repeat}
+.card::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 38%,rgba(26,14,8,.85));z-index:0}
+.card>*{position:relative;z-index:1}
+.card:hover{transform:translateY(-8px);box-shadow:0 30px 50px rgba(58,36,21,.35)}
+.card:hover::before{transform:scale(1.1)}
+.tag{align-self:flex-start;border:1px solid var(--brass);color:var(--brass);font-size:.66rem;letter-spacing:.22em;text-transform:uppercase;padding:4px 12px;margin-bottom:auto}
+.card h3{font-size:1.7rem;margin-bottom:6px}
+.card .pr{color:var(--brass);font-size:.84rem;letter-spacing:.1em;margin-bottom:18px}
+.card .btn{align-self:flex-start;min-height:42px;padding:0 22px;font-size:.74rem}
+.note{margin-top:22px;font-size:.8rem;color:#6b6155}
+.dark{background:var(--walnut);color:var(--cream)}
+.dark .lead{color:rgba(253,251,247,.78)}
+.list{margin-top:48px;display:grid;gap:0}
+.row{display:grid;gap:8px;padding:28px 0;border-top:1px solid rgba(201,154,75,.35);transition:padding-left .4s}
+.row:hover{padding-left:14px}
+.row h3{font-size:clamp(1.5rem,2.4vw,2rem)}
+.row p{max-width:54ch;color:rgba(253,251,247,.78)}
+.light .row{border-color:rgba(58,36,21,.2)}
+.light .row p{color:#4b4338}
+.why{display:grid;gap:34px;margin-top:48px}
+.why div{border-left:2px solid var(--brass);padding-left:22px}
+.why h3{font-size:1.7rem;margin-bottom:8px}
+.why p{color:#4b4338}
+.steps{display:grid;gap:0;margin-top:48px;counter-reset:st}
+.step{padding:30px 0;border-top:1px solid rgba(201,154,75,.35);counter-increment:st;display:grid;gap:6px}
+.step::before{content:counter(st);font-family:var(--serif);font-size:2.4rem;color:var(--brass);line-height:1}
+.step h3{font-size:1.7rem}
+.step p{color:rgba(253,251,247,.78);max-width:48ch}
+.quotes{display:grid;gap:22px;margin-top:48px}
+blockquote{background:#fff;border:1px solid rgba(201,154,75,.5);padding:34px;font-family:var(--serif);font-size:1.3rem;line-height:1.4;transition:transform .4s,box-shadow .4s}
+blockquote:hover{transform:translateY(-6px);box-shadow:0 22px 40px rgba(58,36,21,.15)}
+blockquote cite{display:block;margin-top:18px;font-family:var(--sans);font-style:normal;font-size:.8rem;letter-spacing:.1em;color:#6b6155}
+.contact{background:var(--walnut);color:var(--cream)}
+.contact h2.t{max-width:14ch}
+.cgrid{display:grid;gap:36px;margin-top:44px}
+.cgrid dt{font-size:.7rem;letter-spacing:.26em;text-transform:uppercase;color:var(--brass);margin-bottom:6px}
+.cgrid dd{margin-bottom:22px;font-size:1.05rem}
+.cgrid dd a{border-bottom:1px solid var(--brass)}
+.mapbox{margin-top:48px;border:1px solid rgba(201,154,75,.5);background:#2a190e}
+.mapbox iframe{display:block;width:100%;height:450px;border:0}
+.mapact{margin-top:22px}
+footer{background:var(--black);color:rgba(253,251,247,.7);padding:40px 0 calc(40px + 70px);font-size:.82rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between}
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:1fr 1fr;background:var(--black);padding-bottom:env(safe-area-inset-bottom,0px);border-top:1px solid var(--brass)}
+.mbar a{display:flex;align-items:center;justify-content:center;min-height:54px;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;font-weight:600}
+.mbar a:first-child{background:var(--brass);color:var(--black)}
+.mbar a:last-child{color:var(--cream)}
+@media(min-width:768px){
+.wrap{padding:0 40px}.nav,.hero-ui{padding-left:40px;padding-right:40px}.hero-ui{padding-bottom:72px}.scroll{right:40px}
+.trust .grid{grid-template-columns:repeat(4,1fr)}
+.cards{grid-template-columns:repeat(3,1fr)}
+.row{grid-template-columns:1fr 1.2fr;align-items:baseline;gap:40px}
+.why{grid-template-columns:repeat(3,1fr)}
+.steps{grid-template-columns:repeat(3,1fr);gap:40px}.step{border-top:1px solid rgba(201,154,75,.35)}
+.quotes{grid-template-columns:1fr 1fr}
+.cgrid{grid-template-columns:1fr 1fr}
+.mbar{display:none}footer{padding-bottom:40px}
+}
+@media(max-width:767px){.hero .ctas{display:none}.hero-ui{padding-bottom:90px}}
+@media(min-width:900px){.stage{height:calc(var(--hl)*2.25)}}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+.nl{display:none;gap:28px;font-size:.8rem;letter-spacing:.08em}.nl a{color:#FBF6EC;text-shadow:0 1px 6px #000}
+details{border-bottom:1px solid rgba(201,154,75,.5);padding:18px 0}summary{cursor:pointer;font:600 1.3rem var(--serif)}details p{margin-top:10px}
+.enq{display:grid;gap:14px;max-width:560px;margin-top:48px}.enq input,.enq select,.enq textarea{font:inherit;font-size:16px;padding:14px;border:1px solid rgba(74,31,24,.25);background:#fff;color:#1C0F0C}
+footer .fg{display:grid;gap:28px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}footer h4{font:600 1.25rem var(--serif);color:var(--brass);margin-bottom:12px}footer .fg a{display:block;padding:5px 0}footer a{color:inherit}footer .fb{border-top:1px solid rgba(201,154,75,.3);margin-top:32px;padding-top:20px}
+@media(min-width:900px){.nl{display:flex}}
+.card .pr{color:#FBF6EC}#track{height:450vh;position:relative}#hero{position:sticky;top:0}@media(max-width:899px){.cards{grid-template-columns:minmax(0,440px);justify-content:center}}.s h2.t{max-width:24ch}html{scroll-behavior:smooth}</style>
+</head>
+<body>
+
+<div id="pre" aria-hidden="true">
+  <div class="word"><span style="animation-delay:0.00s">O</span><span style="animation-delay:0.05s">M</span><span style="animation-delay:0.10s">&nbsp;</span><span style="animation-delay:0.15s">E</span><span style="animation-delay:0.20s">S</span><span style="animation-delay:0.25s">T</span><span style="animation-delay:0.30s">A</span><span style="animation-delay:0.35s">T</span><span style="animation-delay:0.40s">E</span></div>
+  <div class="bar"><i></i></div>
+</div>
+
+<div id="track"><header class="hero" id="hero">
+  <div class="vwrap" id="vwrap">
+    <video id="vid" muted playsinline preload="auto" poster="om-poster.jpg" disablepictureinpicture tabindex="-1" aria-label="Representative walkthrough of a home"></video>
+  </div>
+  <div class="shade"></div>
+  <nav class="nav" aria-label="Primary">
+    <a class="logo" href="#hero">OM ESTATE</a><nav class="nl"><a href="#homes">Services</a><a href="#why">About</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav>
+    <a class="btn btn-line" href="tel:+919273053861">Call</a>
+  </nav>
+  <div class="hero-ui">
+    <span class="label">Om Estate Agency</span>
+    <div class="stage" id="stage">
+      <div class="slide"><h1>Find Your Home in Vasai West</h1></div>
+      <div class="slide"><h2>Living Spaces with Room to Breathe</h2></div>
+      <div class="slide"><h2>Kitchens Made for Everyday Life</h2></div>
+      <div class="slide"><h2>Bedrooms That Feel Like a Retreat</h2></div>
+      <div class="slide"><h2>From First Visit to Final Keys</h2></div>
+      <div class="slide"><h2>Your Next Address Awaits</h2></div>
+    </div>
+    <p class="sub" id="sub">Buy, sell and rent property with Om Estate Agency. Representative visuals.</p>
+    <div class="ctas">
+      <a class="btn btn-fill" href="tel:+919273053861">Call Now</a>
+      <a class="btn btn-line" href="https://wa.me/919273053861" target="_blank" rel="noopener">WhatsApp Enquiry</a>
+    </div>
+  </div>
+  <div class="scroll" aria-hidden="true">Scroll<i></i></div>
+  <div class="prog" id="prog"></div>
+</header></div>
+
+<main id="main">
+
+
+<section class="s" id="homes"><div class="wrap"><span class="label">How we help</span><h2 class="t" data-r>Property in Vasai West</h2><div class="cards"><article class="card" data-r><h3>Buy</h3><p class="pr">Find your next home</p><a class="btn btn-line" href="https://wa.me/919273053861?text=I%20want%20to%20buy%20a%20property." target="_blank" rel="noopener">Enquire</a></article><article class="card" data-r><h3>Sell</h3><p class="pr">List your property</p><a class="btn btn-line" href="https://wa.me/919273053861?text=I%20want%20to%20sell%20a%20property." target="_blank" rel="noopener">Enquire</a></article><article class="card" data-r><h3>Rent</h3><p class="pr">Tenants and owners</p><a class="btn btn-line" href="https://wa.me/919273053861?text=I%20have%20a%20rental%20enquiry." target="_blank" rel="noopener">Enquire</a></article></div><p class="note">Representative visuals, not a specific listing.</p></div></section>
+
+
+<section class="s" id="why">
+  <div class="wrap">
+    <span class="label">Why Om Estate</span>
+    <h2 class="t" data-r>Close to where you live</h2>
+    <div class="why"><div data-r><h3>Local office</h3><p>Visit us near Bhabola Naka, Vasai West.</p></div><div data-r><h3>Direct contact</h3><p>Reach us by phone or WhatsApp.</p></div><div data-r><h3>Guided visits</h3><p>See properties that match your brief.</p></div></div>
+  </div>
+</section>
+
+
+<section class="s" id="process">
+  <div class="wrap">
+    <span class="label">Process</span>
+    <h2 class="t" data-r>Simple from start to keys</h2>
+    <div class="steps" style="color:var(--black)">
+      <div class="step" data-r><h3>Requirement</h3><p style="color:#4b4338">Tell us your needs, budget and preferred area.</p></div>
+      <div class="step" data-r><h3>Curated visits</h3><p style="color:#4b4338">We arrange site visits matched to your brief.</p></div>
+      <div class="step" data-r><h3>Token + Agreement + Keys</h3><p style="color:#4b4338">We guide you through each step to handover.</p></div>
+    </div>
+  </div>
+</section>
+
+
+<section class="s" id="faq"><div class="wrap"><span class="label">Good to know</span><h2 class="t" data-r>Questions, answered</h2>
+<details data-r><summary>What should I share when I enquire?</summary><p>Whether you want to buy, sell or rent, the locality, flat size, budget and timeline.</p></details>
+<details data-r><summary>What should I check before booking a flat?</summary><p>For a new project, verify its registration on the MahaRERA website. Have a lawyer review title and agreement papers.</p></details>
+<details data-r><summary>How do I arrange a visit?</summary><p>Call or send a WhatsApp message with a day and time that suits you.</p></details>
+<form class="enq" data-r onsubmit="event.preventDefault();var f=this;window.open('https://wa.me/919273053861?text='+encodeURIComponent('Name: '+f.n.value+'\nI want to: '+f.w.value+'\nDetails: '+f.d.value),'_blank')"><h3>Send your requirement</h3><input name="n" placeholder="Your name" aria-label="Your name" required><select name="w" aria-label="I want to"><option>Buy</option><option>Sell</option><option>Rent</option></select><textarea name="d" rows="3" placeholder="Area, size, budget" aria-label="Details"></textarea><button class="btn btn-fill">Send on WhatsApp</button></form></div></section>
+<section class="s contact" id="contact">
+  <div class="wrap">
+    <span class="label">Contact</span>
+    <h2 class="t" data-r>Book a Property Visit</h2>
+    <div class="ctas" style="margin-top:32px">
+      <a class="btn btn-fill" href="tel:+919273053861">Call Now</a>
+      <a class="btn btn-line" href="https://wa.me/919273053861" target="_blank" rel="noopener">WhatsApp Enquiry</a>
+    </div>
+    <dl class="cgrid"><div><dt>Phone</dt><dd><a href="tel:+919273053861">+91 92730 53861</a></dd></div><div><dt>Address</dt><dd>Om Estate Agency<br>Shop No. 3, near Bhabola Naka, Suyog Nagar,<br>Vasai West, Maharashtra 401202</dd></div></dl>
+<div class="mapbox"><iframe src="https://maps.google.com/maps?q=19.3686042,72.8172341&amp;z=17&amp;output=embed" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin" title="Om Estate Agency location map"></iframe></div>
+<div class="mapact"><a class="btn btn-fill" href="https://www.google.com/maps/search/?api=1&amp;query=OM+ESTATE+AGENCY&amp;query_place_id=ChIJRS6XsQKv5zsRAS_tnRodE5w" target="_blank" rel="noopener">Open in Google Maps</a></div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap fg"><div><h4>Om Estate Agency</h4><p>Buy, sell and rent property in Vasai West.</p></div><div><h4>Explore</h4><a href="#homes">Services</a><a href="#why">About</a><a href="#process">Process</a><a href="#faq">FAQ</a></div><div><h4>Contact</h4><a href="tel:+919273053861">+91 92730 53861</a><a href="https://wa.me/919273053861" target="_blank" rel="noopener">WhatsApp</a><a href="#contact">Directions</a></div><div><h4>Visit</h4><p>Shop No. 3, near Bhabola Naka, Suyog Nagar, Vasai West 401202</p></div></div><div class="wrap fb"><span>&copy; 2026 Om Estate Agency</span><span>MahaRERA Agent Reg. No.: [add number]</span><a href="https://maharera.maharashtra.gov.in" target="_blank" rel="noopener">MahaRERA website</a><span>Visuals are representative.</span></div></footer>
+
+<div class="mbar"><a href="tel:+919273053861">Call Now</a><a href="https://wa.me/919273053861" target="_blank" rel="noopener">WhatsApp</a></div>
+
+<script>
+(function(){
+var d=document,$=function(i){return d.getElementById(i)},pre=$("pre"),vid=$("vid"),track=$("track"),vwrap=$("vwrap"),prog=$("prog");
+var slides=[].slice.call(d.querySelectorAll(".slide")),bounds=[0,.15,.35,.5,.7,.8,1],target=0,cur=0;
+function clamp(x){return Math.max(0,Math.min(1,x))}
+function lift(){if(pre&&pre.parentNode)pre.parentNode.removeChild(pre)}
+setTimeout(lift,1200);
+function update(){
+ var span=track.offsetHeight-$("hero").offsetHeight,p=clamp(-track.getBoundingClientRect().top/(span||1));
+ slides.forEach(function(el,i){
+  var inn=i?clamp((p-bounds[i])/.035):1,out=i<slides.length-1?clamp((p-bounds[i+1]+.035)/.035):0,v=inn*(1-out);
+  el.style.opacity=v;el.style.visibility=v>.01?"visible":"hidden";el.style.transform="translate3d("+((1-inn)*70-out*70)+"px,0,0)";
+ });
+ vwrap.style.transform="scale("+(1+.05*p)+")";prog.style.transform="scaleX("+p+")";
+ target=p*((vid.duration||10)-.05);
+}
+function loop(){
+ update();
+ if(vid.readyState>=1&&!vid.seeking){cur+=(target-cur)*.25;if(Math.abs(vid.currentTime-cur)>.02)vid.currentTime=cur}
+ requestAnimationFrame(loop);
+}
+var url=window.innerHeight>window.innerWidth&&window.innerWidth<=900?"om-hero-mobile.mp4":"om-hero.mp4";
+function direct(){vid.src=url;vid.load()}
+/* Load the whole video into memory so seeking works on any host */
+try{
+ if(url.indexOf("data:")===0){var b=atob(url.split(",")[1]),u=new Uint8Array(b.length);for(var i=0;i<b.length;i++)u[i]=b.charCodeAt(i);
+  vid.addEventListener("error",direct,{once:true});vid.src=URL.createObjectURL(new Blob([u],{type:"video/mp4"}))}
+ else if(/^https?:$/.test(location.protocol)){fetch(url).then(function(r){if(!r.ok)throw 0;return r.blob()}).then(function(x){vid.src=URL.createObjectURL(x)}).catch(direct)}
+ else direct();
+}catch(e){direct()}
+function prime(){var p=vid.play();if(p&&p.then)p.then(function(){vid.pause()}).catch(function(){});else vid.pause()}
+["touchstart","click"].forEach(function(e){window.addEventListener(e,prime,{once:true,passive:true})});
+if("IntersectionObserver"in window&&d.body.animate){
+ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){io.unobserve(e.target);e.target.animate([{opacity:0,transform:"translateY(28px)"},{opacity:1,transform:"none"}],{duration:900,easing:"ease-out"})}})},{threshold:.12});
+ [].slice.call(d.querySelectorAll("[data-r]")).forEach(function(el){io.observe(el)});
+}
+loop();
+})();
+</script>
+<script>if(!/^https?:$/.test(location.protocol)||/claude/.test(location.hostname)){var m=document.querySelector('.mapbox');if(m)m.innerHTML='<p style="padding:48px 24px;text-align:center;color:#FBF6EC">The live map is switched off in this preview.<br><b>Om Estate Agency</b>, near Bhabola Naka, Vasai West<br>Use the Google Maps button below.</p>'}</script></body>
+</html>
